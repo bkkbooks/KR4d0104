@@ -1636,6 +1636,7 @@ markers:
   - {type: variant, offset: 4652, length: 1, content: 弊, SBCK: 􅁦}
   - {type: punctuation, offset: 4655, content: (, id: KR4d0104_krp_014-bkkpn1}
   - {type: variant, offset: 4655, length: 4, content: 御名今上, WYG: 慎}
+  - {type: voice, offset: 4655, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 4657, content: /, id: KR4d0104_krp_014-bkkpn2}
   - {type: punctuation, offset: 4659, content: ), id: KR4d0104_krp_014-bkkpn3}
   - {type: 'kr:newline', offset: 4663, content: '
@@ -3036,6 +3037,7 @@ markers:
   - {type: substitution, offset: 8595, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20773}}
   - {type: punctuation, offset: 8598, content: (, id: KR4d0104_krp_014-bkkpn4}
   - {type: variant, offset: 8598, length: 0, content: '', WYG: 即無}
+  - {type: voice, offset: 8598, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 8600, content: /, id: KR4d0104_krp_014-bkkpn5}
   - {type: variant, offset: 8600, length: 2, content: 即無, WYG: ''}
   - {type: punctuation, offset: 8602, content: ), id: KR4d0104_krp_014-bkkpn6}
@@ -3046,6 +3048,7 @@ markers:
   - {type: substitution, offset: 8608, original: 貳, replacement: 二, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20151}}
   - {type: punctuation, offset: 8612, content: (, id: KR4d0104_krp_014-bkkpn7}
   - {type: variant, offset: 8612, length: 3, content: 互之報, WYG: ''}
+  - {type: voice, offset: 8612, length: 7, name: note, id: n3}
   - {type: punctuation, offset: 8615, content: /, id: KR4d0104_krp_014-bkkpn8}
   - {type: punctuation, offset: 8619, content: ), id: KR4d0104_krp_014-bkkpn9}
   - {type: variant, offset: 8619, length: 0, content: '', WYG: 互之報}
@@ -3971,4 +3974,4 @@ markers:
 
       ', id: KR4d0104_krp_014-bkkkrnewl726}
   back: []
-hash: sha256:fdb65ad23cd01d94b241bb97e12119648dc3e312f07c1d81f2d76b8b8b1276c7
+hash: sha256:5f7dda9d3a5d1242b1c9c6bf8d1a9bd831fb5a6139732e2802c531939439b928

@@ -3188,6 +3188,7 @@ markers:
   - {type: substitution, offset: 9641, original: 叅, replacement: 參, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19566}}
   - {type: punctuation, offset: 9644, content: (, id: KR4d0104_krp_012-bkkpn1}
   - {type: variant, offset: 9644, length: 4, content: 御名太上, WYG: 構}
+  - {type: voice, offset: 9644, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 9646, content: /, id: KR4d0104_krp_012-bkkpn2}
   - {type: punctuation, offset: 9648, content: ), id: KR4d0104_krp_012-bkkpn3}
   - {type: 'kr:newline', offset: 9659, content: '
@@ -3591,4 +3592,4 @@ markers:
 
       ', id: KR4d0104_krp_012-bkkkrnewl696}
   back: []
-hash: sha256:81a53e1e32a5c6ebfa2dc7b0a9fc6aa7a21b7a2a1162c7cad934f89633d320f8
+hash: sha256:0dfadd6cd9725a45fff5beac5e30155651a8c0f261d432fbb37caf0c25c4dba6

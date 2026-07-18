@@ -2160,6 +2160,7 @@ markers:
   - {type: variant, offset: 5530, length: 1, content: 于, WYG: 於}
   - {type: punctuation, offset: 5535, content: (, id: KR4d0104_krp_003-bkkpn1}
   - {type: variant, offset: 5535, length: 4, content: 今上御名, WYG: 能慎}
+  - {type: voice, offset: 5535, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 5539, content: ), id: KR4d0104_krp_003-bkkpn2}
   - {type: 'kr:newline', offset: 5547, content: '
 
@@ -3148,6 +3149,7 @@ markers:
   - {type: substitution, offset: 8075, original: 㫖, replacement: 旨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-0003}}
   - {type: punctuation, offset: 8079, content: (, id: KR4d0104_krp_003-bkkpn3}
   - {type: variant, offset: 8079, length: 4, content: 太上御名, WYG: 交}
+  - {type: voice, offset: 8079, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 8082, content: ), id: KR4d0104_krp_003-bkkpn4}
   - {type: 'kr:newline', offset: 8082, content: '
 
@@ -4766,6 +4768,7 @@ markers:
   - {type: line-break, offset: 12571, content: '', id: KR4d0104_SBCK_003-40b08}
   - {type: punctuation, offset: 12577, content: (, id: KR4d0104_krp_003-bkkpn7}
   - {type: variant, offset: 12577, length: 4, content: 今上御名, WYG: 慎}
+  - {type: voice, offset: 12577, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 12581, content: ), id: KR4d0104_krp_003-bkkpn8}
   - {type: 'kr:newline', offset: 12589, content: '
 
@@ -5131,6 +5134,7 @@ markers:
   - {type: variant, offset: 13554, length: 1, content: 于, WYG: 於}
   - {type: punctuation, offset: 13567, content: (, id: KR4d0104_krp_003-bkkpn9}
   - {type: variant, offset: 13567, length: 4, content: 今上御名, WYG: 慎}
+  - {type: voice, offset: 13567, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 13571, content: ), id: KR4d0104_krp_003-bkkpn10}
   - {type: 'kr:newline', offset: 13572, content: '
 
@@ -5818,4 +5822,4 @@ markers:
 
       ', id: KR4d0104_krp_003-bkkkrnewl982}
   back: []
-hash: sha256:d30d67b96cd453cce950f040785a21ed43086318c674581191c14384e5b849b6
+hash: sha256:a672d396e5537ca64ca5a4878af81fad4e0bb7c507cd8c8d999b07e1921f6c4f

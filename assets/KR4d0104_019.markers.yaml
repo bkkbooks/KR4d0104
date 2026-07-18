@@ -4611,6 +4611,7 @@ markers:
   - {type: variant, offset: 11360, length: 1, content: 廉, WYG: 亷}
   - {type: punctuation, offset: 11368, content: (, id: KR4d0104_krp_019-bkkpn1}
   - {type: variant, offset: 11368, length: 4, content: 御諱今上, WYG: 慎}
+  - {type: voice, offset: 11368, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 11370, content: /, id: KR4d0104_krp_019-bkkpn2}
   - {type: punctuation, offset: 11372, content: ), id: KR4d0104_krp_019-bkkpn3}
   - {type: 'kr:newline', offset: 11376, content: '
@@ -6014,4 +6015,4 @@ markers:
 
       ', id: KR4d0104_krp_019-bkkkrnewl956}
   back: []
-hash: sha256:fb6835394449fd21c5f3238ca2b4f39669cb10a0955a90ec40559d4ed2474cb3
+hash: sha256:49c19cb8e8ab6da6e3e0749900d8332b3d30aa4ead1bff4f0109131b32295c34

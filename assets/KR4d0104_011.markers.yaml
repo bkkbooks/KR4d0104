@@ -1748,6 +1748,7 @@ markers:
   - {type: substitution, offset: 4902, original: 隷, replacement: 隸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16817}}
   - {type: punctuation, offset: 4919, content: (, id: KR4d0104_krp_011-bkkpn1}
   - {type: variant, offset: 4919, length: 0, content: '', WYG: 别}
+  - {type: voice, offset: 4919, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 4920, content: /, id: KR4d0104_krp_011-bkkpn2}
   - {type: variant, offset: 4920, length: 2, content: 别書, WYG: ''}
   - {type: punctuation, offset: 4921, content: ), id: KR4d0104_krp_011-bkkpn3}
@@ -1763,6 +1764,7 @@ markers:
   - {type: indent, offset: 4922, content: 　　　, id: KR4d0104_krp_011-bkkind18}
   - {type: punctuation, offset: 4928, content: (, id: KR4d0104_krp_011-bkkpn4}
   - {type: variant, offset: 4928, length: 3, content: 甲辰孟, WYG: ''}
+  - {type: voice, offset: 4928, length: 6, name: note, id: n2}
   - {type: punctuation, offset: 4931, content: /, id: KR4d0104_krp_011-bkkpn5}
   - {type: punctuation, offset: 4934, content: ), id: KR4d0104_krp_011-bkkpn6}
   - {type: 'kr:newline', offset: 4934, content: '
@@ -3300,6 +3302,7 @@ markers:
   - {type: line-break, offset: 9538, content: '', id: KR4d0104_SBCK_011-34a08}
   - {type: punctuation, offset: 9554, content: (, id: KR4d0104_krp_011-bkkpn7}
   - {type: variant, offset: 9554, length: 4, content: 御名太上, WYG: 尋}
+  - {type: voice, offset: 9554, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 9556, content: /, id: KR4d0104_krp_011-bkkpn8}
   - {type: punctuation, offset: 9558, content: ), id: KR4d0104_krp_011-bkkpn9}
   - {type: 'kr:newline', offset: 9559, content: '
@@ -3911,4 +3914,4 @@ markers:
 
       ', id: KR4d0104_krp_011-bkkkrnewl746}
   back: []
-hash: sha256:210b93066ca11ef22870561ce2b05f2fb8ef4da0fc0c1e2d1a58a3e53f8e4f2d
+hash: sha256:c40711a101be50896c2ed983c288bcd71ab19c73e1cb3aa6e5f50ce5e1889cf6
